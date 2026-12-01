@@ -1,12 +1,12 @@
 # 比特币与美股午报｜纳指上涨时比特币在跌，6 万美元是何时收回的？
 
-周一美股交易时段，比特币跌了 1.30%，纳指涨了 0.89%；美股收盘后，比特币才反弹 3.70%，回到 6 万美元上方。按上一期约定，周六晚和周日早的两笔价格都低于 59,876.73 美元，周末转弱的判断兑现；这次反弹发生在检验到期之后。[上一期](/note?p=btc-analysis-2026-11-28) · [周六检查](https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=60&limit=4&end=1795876200) · [周日检查](https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=60&limit=4&end=1795910400) · [周一分时](https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=1800&limit=32&end=1796099256)
+周一美股开盘到收盘，纳指涨近 1%，比特币跌逾 1%；收盘后比特币才反弹 3.70%，重回 6 万美元。上期约好的两次周末检查都低于 59,876.73 美元，偏弱判断兑现。[上期](/note?p=btc-analysis-2026-11-28)
 
-**短线从偏弱调回中性，把握中等，看到明早美股收盘。** 币价已收复周一美股开盘以来的全部跌幅，美国比特币基金的买盘却还没得到证实。北京时间今晚 23:30、明早 05:00，若两次都高于 60,560 美元，才上调为偏强；若都跌回 59,022.81 美元以下，恢复偏弱。[价格依据](https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=60&limit=4&end=1796049000) · [近期高点](https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=3600&limit=170&end=1796099256) · [基金披露](https://farside.co.uk/btc/)
+币价已收回跌幅，基金买盘仍待证实，短线从偏弱调回中性，把握中等。**北京时间今晚 23:30 和明早 05:00**，两次都高于 60,560 美元就转偏强，都低于 59,022.81 美元就转偏弱。
 
 ## 收盘前后，比特币走了两段相反的行情
 
-归档中最近一期为 11 月 28 日。其约定的 Bitstamp 检查点是 28 日 22:30 前和 29 日 08:00 前的最后成交，分别为 **59,249.61、59,317.99 美元**。周一美股重开时报 59,022.81，首小时结束前报 58,592.34，周末相对周五收盘的跌幅仍在扩大。[周五收盘](https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=60&limit=4&end=1795802400) · [重开](https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=60&limit=4&end=1796049000) · [首小时](https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=60&limit=4&end=1796052600)
+归档中最近一期为 11 月 28 日。其约定的 Bitstamp 检查点是 28 日 22:30 前和 29 日 08:00 前的最后成交，分别为 **59,249.61、59,317.99 美元**。周一美股重开时报 59,022.81，首小时结束前报 58,592.34，周末相对周五收盘的跌幅仍在扩大。[周五收盘](https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=60&limit=4&end=1795802400) · [重开](https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=60&limit=4&end=1796049000) · [首小时](https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=60&limit=4&end=1796052600) [周六检查](https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=60&limit=4&end=1795876200) · [周日检查](https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=60&limit=4&end=1795910400)
 
 美东 11 月 30 日 09:30 至 16:00，即北京时间 30 日 22:30 至 1 日 05:00，纳指从 24,263.16 点涨至 24,479.21 点，比特币从 59,022.81 跌至 **58,253.07 美元**。随后到本期成交，比特币独自上涨约 **2,158 美元**。若只看滚动 24 小时的微涨，就会漏掉这次反转。[纳指日线](https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?interval=1d&range=5d) · [BTC 开盘](https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=60&limit=4&end=1796049000) · [BTC 收盘](https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=60&limit=4&end=1796072400) · [本期成交所在分钟](https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=60&limit=3&end=1796099260)
 
