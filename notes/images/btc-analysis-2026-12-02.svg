@@ -1,0 +1,555 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="471.6pt" height="478.8pt" viewBox="0 0 471.6 478.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>12月2日午报：纳指续涨，比特币只在第一次检查越线</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>12月2日午报：纳指续涨，比特币只在第一次检查越线</dc:title>
+    <dc:description>最近7日美元小时收盘价与周二美股时段归一化对照。两次检查的比特币价格为60,875.34和60,420.38美元。</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 478.8 
+L 471.6 478.8 
+L 471.6 0 
+L 0 0 
+z
+" style="fill: #fbf9f3"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 73.098 199.282364 
+L 451.7928 199.282364 
+L 451.7928 81.396 
+L 73.098 81.396 
+z
+" style="fill: #fbf9f3"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 96.135225 199.282364 
+L 110.396364 199.282364 
+L 110.396364 81.396 
+L 96.135225 81.396 
+z
+" clip-path="url(#p2e26c32aa4)" style="fill: #dde8e3"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 201.448253 199.282364 
+L 209.127328 199.282364 
+L 209.127328 81.396 
+L 201.448253 81.396 
+z
+" clip-path="url(#p2e26c32aa4)" style="fill: #dde8e3"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 359.417795 199.282364 
+L 373.678934 199.282364 
+L 373.678934 81.396 
+L 359.417795 81.396 
+z
+" clip-path="url(#p2e26c32aa4)" style="fill: #dde8e3"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 412.074308 199.282364 
+L 426.335448 199.282364 
+L 426.335448 81.396 
+L 412.074308 81.396 
+z
+" clip-path="url(#p2e26c32aa4)" style="fill: #dde8e3"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 14px; font-family: 'Noto Sans CJK JP', 'DejaVu Sans'; text-anchor: middle; fill: #4e5c5d" x="99.426257" y="216.425489" transform="rotate(-0 99.426257 216.425489)">11/26</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 14px; font-family: 'Noto Sans CJK JP', 'DejaVu Sans'; text-anchor: middle; fill: #4e5c5d" x="204.739285" y="216.425489" transform="rotate(-0 204.739285 216.425489)">11/28</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 14px; font-family: 'Noto Sans CJK JP', 'DejaVu Sans'; text-anchor: middle; fill: #4e5c5d" x="310.052313" y="216.425489" transform="rotate(-0 310.052313 216.425489)">11/30</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 14px; font-family: 'Noto Sans CJK JP', 'DejaVu Sans'; text-anchor: middle; fill: #4e5c5d" x="415.365341" y="216.425489" transform="rotate(-0 415.365341 216.425489)">12/2</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_5">
+      <path d="M 73.098 179.276924 
+L 451.7928 179.276924 
+" clip-path="url(#p2e26c32aa4)" style="fill: none; stroke: #dde1d9; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_5">
+      <text style="font-size: 14px; font-family: 'Noto Sans CJK JP', 'DejaVu Sans'; text-anchor: end; fill: #4e5c5d" x="67.098" y="184.848486" transform="rotate(-0 67.098 184.848486)">58,500</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_7">
+      <path d="M 73.098 135.80895 
+L 451.7928 135.80895 
+" clip-path="url(#p2e26c32aa4)" style="fill: none; stroke: #dde1d9; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_6">
+      <text style="font-size: 14px; font-family: 'Noto Sans CJK JP', 'DejaVu Sans'; text-anchor: end; fill: #4e5c5d" x="67.098" y="141.380512" transform="rotate(-0 67.098 141.380512)">60,000</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_9">
+      <path d="M 73.098 92.340975 
+L 451.7928 92.340975 
+" clip-path="url(#p2e26c32aa4)" style="fill: none; stroke: #dde1d9; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_7">
+      <text style="font-size: 14px; font-family: 'Noto Sans CJK JP', 'DejaVu Sans'; text-anchor: end; fill: #4e5c5d" x="67.098" y="97.912538" transform="rotate(-0 67.098 97.912538)">61,500</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_11">
+    <path d="M 75.292021 160.934598 
+L 77.486043 162.65593 
+L 79.680064 160.332711 
+L 81.874086 174.609043 
+L 84.068107 154.787647 
+L 86.262128 164.684725 
+L 88.45615 169.881756 
+L 90.650171 177.526613 
+L 92.844193 174.473133 
+L 95.038214 193.923893 
+L 97.232236 189.571589 
+L 99.426257 186.279325 
+L 101.620278 178.287593 
+L 103.8143 149.614088 
+L 106.008321 145.87961 
+L 108.202343 141.281568 
+L 110.396364 130.986033 
+L 112.590385 130.950389 
+L 114.784407 134.89873 
+L 116.978428 124.735918 
+L 119.17245 123.49795 
+L 121.366471 113.19633 
+L 123.560493 117.838999 
+L 125.754514 115.889895 
+L 127.948535 109.794526 
+L 130.142557 114.748136 
+L 132.336578 122.134504 
+L 134.5306 122.850857 
+L 136.724621 111.676689 
+L 138.918642 111.028727 
+L 141.112664 123.169912 
+L 143.306685 117.049331 
+L 145.500707 113.682591 
+L 147.694728 112.535327 
+L 149.888749 116.776062 
+L 152.082771 120.056735 
+L 154.276792 122.658728 
+L 156.470814 122.661046 
+L 158.664835 124.091722 
+L 160.858857 117.103521 
+L 163.052878 115.875116 
+L 165.246899 114.408507 
+L 167.440921 122.311854 
+L 169.634942 121.540732 
+L 171.828964 118.114007 
+L 174.022985 117.121198 
+L 176.217006 99.8534 
+L 178.411028 97.178381 
+L 180.605049 97.276329 
+L 182.799071 86.754471 
+L 184.993092 88.762981 
+L 187.187114 90.04036 
+L 189.381135 88.227456 
+L 191.575156 90.555601 
+L 193.769178 89.80998 
+L 195.963199 89.894887 
+L 198.157221 91.014043 
+L 200.351242 95.390398 
+L 202.545263 161.051961 
+L 204.739285 134.128478 
+L 206.933306 138.849389 
+L 209.127328 139.381148 
+L 211.321349 140.059538 
+L 213.51537 140.089676 
+L 215.709392 143.28747 
+L 217.903413 143.274719 
+L 220.097435 144.839566 
+L 222.291456 139.503727 
+L 224.485478 140.546089 
+L 226.679499 132.283407 
+L 228.87352 138.669432 
+L 231.067542 136.837981 
+L 233.261563 137.738058 
+L 235.455585 145.224692 
+L 237.649606 144.803053 
+L 239.843627 141.919677 
+L 242.037649 150.040364 
+L 244.23167 149.210995 
+L 246.425692 159.055332 
+L 248.619713 159.427708 
+L 250.813735 160.286056 
+L 253.007756 163.291142 
+L 255.201777 157.034072 
+L 257.395799 151.653026 
+L 259.58982 149.02785 
+L 261.783842 154.67405 
+L 263.977863 152.275488 
+L 266.171884 156.385819 
+L 268.365906 157.350229 
+L 270.559927 158.114975 
+L 272.753949 154.160839 
+L 274.94797 155.572678 
+L 277.141991 159.281945 
+L 279.336013 159.189504 
+L 281.530034 156.300042 
+L 283.724056 157.923137 
+L 285.918077 156.743416 
+L 288.112099 149.606264 
+L 290.30612 152.771892 
+L 292.500141 155.300569 
+L 294.694163 174.394311 
+L 296.888184 176.633781 
+L 299.082206 180.704122 
+L 301.276227 163.901432 
+L 303.470248 167.762547 
+L 305.66427 146.36819 
+L 307.858291 139.59501 
+L 310.052313 138.086671 
+L 312.246334 134.082691 
+L 314.440356 135.646669 
+L 316.634377 119.336036 
+L 318.828398 124.180397 
+L 321.02242 130.791586 
+L 323.216441 151.836171 
+L 325.410463 155.001799 
+L 327.604484 137.486813 
+L 329.798505 132.218785 
+L 331.992527 140.235148 
+L 334.186548 125.499215 
+L 336.38057 125.245362 
+L 338.574591 128.145835 
+L 340.768613 134.677623 
+L 342.962634 135.711581 
+L 345.156655 146.461501 
+L 347.350677 150.626023 
+L 349.544698 158.808145 
+L 351.73872 146.803159 
+L 353.932741 155.969686 
+L 356.126762 149.121162 
+L 358.320784 161.997245 
+L 360.514805 163.914183 
+L 362.708827 169.417808 
+L 364.902848 168.121013 
+L 367.096869 168.905465 
+L 369.290891 187.016542 
+L 371.484912 192.947892 
+L 373.678934 186.432622 
+L 375.872955 166.800166 
+L 380.260998 149.16405 
+L 382.455019 151.697943 
+L 384.649041 155.486902 
+L 386.843062 131.35609 
+L 389.037084 121.727065 
+L 391.231105 122.055103 
+L 393.425126 125.114379 
+L 395.619148 121.209506 
+L 397.813169 117.805963 
+L 400.007191 111.717839 
+L 402.201212 109.941448 
+L 404.395234 100.120294 
+L 406.589255 102.222695 
+L 408.783276 102.45916 
+L 410.977298 118.826881 
+L 413.171319 105.966736 
+L 415.365341 107.517384 
+L 417.559362 116.796637 
+L 419.753383 122.962135 
+L 421.947405 115.596052 
+L 424.141426 118.526083 
+L 426.335448 123.626905 
+L 428.529469 126.192964 
+L 430.72349 141.486157 
+L 432.917512 146.674494 
+L 435.111533 141.396903 
+L 437.305555 146.189102 
+L 439.499576 143.882981 
+L 441.693598 141.75276 
+L 441.693598 141.75276 
+" clip-path="url(#p2e26c32aa4)" style="fill: none; stroke: #137665; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 441.693598 141.75276 
+L 443.016714 132.685051 
+" clip-path="url(#p2e26c32aa4)" style="fill: none; stroke-dasharray: 1.5,2.475; stroke-dashoffset: 0; stroke: #137665; stroke-width: 1.5"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 73.098 199.282364 
+L 451.7928 199.282364 
+" style="fill: none; stroke: #a9b5ac; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 15px; font-family: 'Noto Sans CJK JP', 'DejaVu Sans'; text-anchor: start; fill: #172b32" x="73.098" y="73.396" transform="rotate(-0 73.098 73.396)">近七日每小时收盘价（美元）</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="ma8efeef9d8" d="M 0 3.082207 
+C 0.817411 3.082207 1.601453 2.757446 2.179449 2.179449 
+C 2.757446 1.601453 3.082207 0.817411 3.082207 0 
+C 3.082207 -0.817411 2.757446 -1.601453 2.179449 -2.179449 
+C 1.601453 -2.757446 0.817411 -3.082207 0 -3.082207 
+C -0.817411 -3.082207 -1.601453 -2.757446 -2.179449 -2.179449 
+C -2.757446 -1.601453 -3.082207 -0.817411 -3.082207 0 
+C -3.082207 0.817411 -2.757446 1.601453 -2.179449 2.179449 
+C -1.601453 2.757446 -0.817411 3.082207 0 3.082207 
+z
+" style="stroke: #137665"/>
+    </defs>
+    <g clip-path="url(#p2e26c32aa4)">
+     <use xlink:href="#ma8efeef9d8" x="443.016714" y="132.685051" style="fill: #fbf9f3; stroke: #137665"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_8">
+    <path d="M 73.098 392.616 
+L 451.7928 392.616 
+L 451.7928 274.729636 
+L 73.098 274.729636 
+z
+" style="fill: #fbf9f3"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 77.756293 392.616 
+L 245.972439 392.616 
+L 245.972439 274.729636 
+L 77.756293 274.729636 
+z
+" clip-path="url(#pa88f72d94e)" style="fill: #dde8e3; stroke: #dde8e3; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_5">
+     <g id="line2d_13"/>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_14"/>
+     <g id="text_9">
+      <text style="font-size: 14px; font-family: 'Noto Sans CJK JP', 'DejaVu Sans'; text-anchor: middle; fill: #4e5c5d" x="103.6357" y="409.759125" transform="rotate(-0 103.6357 409.759125)">23:30</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_15"/>
+     <g id="text_10">
+      <text style="font-size: 14px; font-family: 'Noto Sans CJK JP', 'DejaVu Sans'; text-anchor: middle; fill: #4e5c5d" x="245.972439" y="409.759125" transform="rotate(-0 245.972439 409.759125)">05:00</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_16"/>
+     <g id="text_11">
+      <text style="font-size: 14px; font-family: 'Noto Sans CJK JP', 'DejaVu Sans'; text-anchor: middle; fill: #4e5c5d" x="349.490066" y="409.759125" transform="rotate(-0 349.490066 409.759125)">09:00</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_17"/>
+     <g id="text_12">
+      <text style="font-size: 14px; font-family: 'Noto Sans CJK JP', 'DejaVu Sans'; text-anchor: middle; fill: #4e5c5d" x="442.735008" y="409.759125" transform="rotate(-0 442.735008 409.759125)">12:36</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_4">
+     <g id="line2d_18">
+      <path d="M 73.098 373.981042 
+L 451.7928 373.981042 
+" clip-path="url(#pa88f72d94e)" style="fill: none; stroke: #dde1d9; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_19"/>
+     <g id="text_13">
+      <text style="font-size: 14px; font-family: 'Noto Sans CJK JP', 'DejaVu Sans'; text-anchor: end; fill: #4e5c5d" x="67.098" y="379.552605" transform="rotate(-0 67.098 379.552605)">99</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_20">
+      <path d="M 73.098 333.470264 
+L 451.7928 333.470264 
+" clip-path="url(#pa88f72d94e)" style="fill: none; stroke: #dde1d9; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_21"/>
+     <g id="text_14">
+      <text style="font-size: 14px; font-family: 'Noto Sans CJK JP', 'DejaVu Sans'; text-anchor: end; fill: #4e5c5d" x="67.098" y="339.041827" transform="rotate(-0 67.098 339.041827)">100</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_22">
+      <path d="M 73.098 292.959486 
+L 451.7928 292.959486 
+" clip-path="url(#pa88f72d94e)" style="fill: none; stroke: #dde1d9; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_23"/>
+     <g id="text_15">
+      <text style="font-size: 14px; font-family: 'Noto Sans CJK JP', 'DejaVu Sans'; text-anchor: end; fill: #4e5c5d" x="67.098" y="298.531049" transform="rotate(-0 67.098 298.531049)">101</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_24">
+    <path d="M 77.756293 333.470264 
+L 90.695997 308.989913 
+L 103.6357 332.215456 
+L 116.575404 303.516232 
+L 129.515107 304.991984 
+L 142.454811 308.529023 
+L 155.394514 304.67957 
+L 168.334218 302.91556 
+L 181.273921 304.327863 
+L 194.213625 301.125784 
+L 207.153328 296.899825 
+L 220.093032 294.52999 
+L 233.032735 293.307712 
+L 245.972439 294.948367 
+" clip-path="url(#pa88f72d94e)" style="fill: none; stroke: #b45732; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_25">
+    <path d="M 440.067991 357.955951 
+L 442.735008 352.713905 
+" clip-path="url(#pa88f72d94e)" style="fill: none; stroke-dasharray: 1.6,2.64; stroke-dashoffset: 0; stroke: #137665; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_26">
+    <path d="M 73.098 322.381811 
+L 451.7928 322.381811 
+" clip-path="url(#pa88f72d94e)" style="fill: none; stroke-dasharray: 2.28,2.85; stroke-dashoffset: 0; stroke: #4e5c5d; stroke-width: 0.95"/>
+   </g>
+   <g id="line2d_27">
+    <path d="M 103.6357 392.616 
+L 103.6357 274.729636 
+" clip-path="url(#pa88f72d94e)" style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #a9b5ac; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_28">
+    <path d="M 245.972439 392.616 
+L 245.972439 274.729636 
+" clip-path="url(#pa88f72d94e)" style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #a9b5ac; stroke-width: 0.8"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 73.098 392.616 
+L 451.7928 392.616 
+" style="fill: none; stroke: #a9b5ac; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_29">
+    <path d="M 77.756293 333.470264 
+L 90.695997 290.869168 
+L 103.6357 301.229838 
+L 116.575404 294.458443 
+L 129.515107 314.490235 
+L 142.454811 315.93708 
+L 155.394514 319.593432 
+L 168.334218 330.208323 
+L 181.273921 330.270034 
+L 194.213625 313.158092 
+L 207.153328 311.724662 
+L 220.093032 319.940219 
+L 233.032735 326.27964 
+L 245.972439 331.747063 
+L 258.912142 340.456976 
+L 271.851846 337.686707 
+L 284.791549 345.045694 
+L 297.731253 373.085776 
+L 310.670956 385.6526 
+L 323.61066 385.095192 
+L 336.550363 382.898429 
+L 349.490066 372.87918 
+L 362.42977 379.824974 
+L 375.369473 383.971657 
+L 388.309177 384.444548 
+L 401.24888 378.633692 
+L 414.188584 381.900328 
+L 427.128287 373.702882 
+L 440.067991 357.955951 
+" clip-path="url(#pa88f72d94e)" style="fill: none; stroke: #137665; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 15px; font-family: 'Noto Sans CJK JP', 'DejaVu Sans'; text-anchor: start; fill: #172b32" x="73.098" y="266.729636" transform="rotate(-0 73.098 266.729636)">周二 22:30 美股开盘＝100</text>
+   </g>
+   <g id="PathCollection_2">
+    <g clip-path="url(#pa88f72d94e)">
+     <use xlink:href="#ma8efeef9d8" x="442.735008" y="352.713905" style="fill: #fbf9f3; stroke: #137665"/>
+    </g>
+   </g>
+   <g id="PathCollection_3">
+    <defs>
+     <path id="m1963637cd8" d="M 0 3.082207 
+C 0.817411 3.082207 1.601453 2.757446 2.179449 2.179449 
+C 2.757446 1.601453 3.082207 0.817411 3.082207 0 
+C 3.082207 -0.817411 2.757446 -1.601453 2.179449 -2.179449 
+C 1.601453 -2.757446 0.817411 -3.082207 0 -3.082207 
+C -0.817411 -3.082207 -1.601453 -2.757446 -2.179449 -2.179449 
+C -2.757446 -1.601453 -3.082207 -0.817411 -3.082207 0 
+C -3.082207 0.817411 -2.757446 1.601453 -2.179449 2.179449 
+C -1.601453 2.757446 -0.817411 3.082207 0 3.082207 
+z
+" style="stroke: #ffffff; stroke-width: 0.7"/>
+    </defs>
+    <g clip-path="url(#pa88f72d94e)">
+     <use xlink:href="#m1963637cd8" x="103.6357" y="301.229838" style="fill: #137665; stroke: #ffffff; stroke-width: 0.7"/>
+    </g>
+   </g>
+   <g id="PathCollection_4">
+    <g clip-path="url(#pa88f72d94e)">
+     <use xlink:href="#m1963637cd8" x="245.972439" y="331.747063" style="fill: #137665; stroke: #ffffff; stroke-width: 0.7"/>
+    </g>
+   </g>
+  </g>
+  <g id="text_17">
+   <text style="font-weight: 700; font-size: 20px; font-family: 'Noto Sans CJK JP', 'DejaVu Sans'; text-anchor: start; fill: #172b32" x="24.5232" y="23.94" transform="rotate(-0 24.5232 23.94)">纳指续涨，比特币只在第一次检查越线</text>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 13px; font-family: 'Noto Sans CJK JP', 'DejaVu Sans'; text-anchor: start; fill: #4e5c5d" x="25.938" y="47.88" transform="rotate(-0 25.938 47.88)">12 月 2 日  ·  北京时间  ·  BTC / USD</text>
+  </g>
+  <g id="text_19">
+   <text style="font-size: 14px; font-family: 'Noto Sans CJK JP', 'DejaVu Sans'; text-anchor: start; fill: #137665" x="25.938" y="428.0472" transform="rotate(-0 25.938 428.0472)">━ 比特币</text>
+  </g>
+  <g id="text_20">
+   <text style="font-size: 14px; font-family: 'Noto Sans CJK JP', 'DejaVu Sans'; text-anchor: start; fill: #b45732" x="150.912" y="428.0472" transform="rotate(-0 150.912 428.0472)">━ 纳指</text>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 13.5px; font-family: 'Noto Sans CJK JP', 'DejaVu Sans'; text-anchor: start; fill: #4e5c5d" x="249.948" y="428.0472" transform="rotate(-0 249.948 428.0472)">┄ 60,560 美元门槛</text>
+  </g>
+  <g id="text_22">
+   <text style="font-size: 12.3px; font-family: 'Noto Sans CJK JP', 'DejaVu Sans'; text-anchor: start; fill: #4e5c5d" x="25.938" y="452.9448" transform="rotate(-0 25.938 452.9448)">浅绿为美股交易时段。空心点为 12:36:11 成交。</text>
+  </g>
+  <g id="text_23">
+   <text style="font-size: 12.3px; font-family: 'Noto Sans CJK JP', 'DejaVu Sans'; text-anchor: start; fill: #4e5c5d" x="25.938" y="470.1816" transform="rotate(-0 25.938 470.1816)">末笔 60,107.80 美元  ·  资料截止 12:42</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2e26c32aa4">
+   <rect x="73.098" y="81.396" width="378.6948" height="117.886364"/>
+  </clipPath>
+  <clipPath id="pa88f72d94e">
+   <rect x="73.098" y="274.729636" width="378.6948" height="117.886364"/>
+  </clipPath>
+ </defs>
+</svg>
