@@ -1,5 +1,11 @@
 [
   {
+    "slug": "btc-analysis-2026-12-13",
+    "title": "Ledger 提醒曾用旧版应用转账的 Taproot 用户迁移比特币",
+    "date": "2026-12-13",
+    "summary": "Ledger 12 月 11 日公告称，曾用低于 2.6.0 版的设备端 Bitcoin 应用从 Taproot 账户转出 BTC 的用户，应按设备型号迁移资金。只收未发的 Taproot 账户不在此次影响范围内。"
+  },
+  {
     "slug": "btc-analysis-2026-12-12",
     "title": "比特币日线周涨 3.31%，对齐美股收盘却跌 3.11%",
     "date": "2026-12-12",
