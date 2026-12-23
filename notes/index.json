@@ -1,5 +1,11 @@
 [
   {
+    "slug": "btc-analysis-2026-12-23",
+    "title": "Anthropic 公开密码学笔记，比特币抗量子草案仍停在评审阶段",
+    "date": "2026-12-23",
+    "summary": "Anthropic 公开 222 篇标明由 Claude 撰写的密码学笔记。其中 000011 评审的是 12 月 7 日的比特币签名草案，不是已经启用的升级；开发者 12 月 17 日已另发修订稿 Waystone。"
+  },
+  {
     "slug": "btc-analysis-2026-12-15",
     "title": "现货比特币 ETF 从 ARKB 改用 TBIT，仍是同一只基金",
     "date": "2026-12-15",
